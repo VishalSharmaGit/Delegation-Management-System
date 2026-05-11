@@ -92,7 +92,9 @@ The entire system is powered by Google Apps Script with Google Sheets as the bac
 **👨‍💻 Author**
 
 Developed by Vishal Sharma
+
 Passionate about Automation, Google Apps Script, Data Management, and Workflow Systems.
 
 **⭐ Support**
+
 If you like this project, give it a ⭐ on GitHub and support the project.
