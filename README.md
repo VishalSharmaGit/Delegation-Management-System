@@ -1,6 +1,7 @@
 This system helps teams manage task assignments, track pending work, monitor follow-ups, and automate reminders — all from a centralized dashboard.
 
 Link to see the Web App: https://script.google.com/macros/s/AKfycbxIOusrifxIvDV2GaA-QaVeiaLN3iWJIQQa-FLAAWz5_TQ08kuwcXUYJZ4Q1FJmwGiO/exec
+
 📌 Overview
 
 The Delegation Management System is designed to simplify task management and improve team coordination.
@@ -15,6 +16,7 @@ It allows admins and team members to:
 The entire system is powered by Google Apps Script with Google Sheets as the backend database, making it lightweight, scalable, and easy to use without any external server.
 
 ✨ **Features**
+
 **✅ Task Assignment**
  - Assign tasks to team members
  - Set deadlines and priorities
